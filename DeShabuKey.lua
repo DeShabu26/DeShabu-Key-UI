@@ -2,7 +2,7 @@
 --
 -- Top of any script:
 --   local KeyOk = loadstring(game:HttpGet("<raw DeShabuKey.lua link>"))()({
---       ScriptName = "DeShabu Scripts",
+--       ScriptName = "DeShabu Key System",
 --       Service = "120515",          -- jnkie service (name or ID)
 --       Provider = "33868",          -- jnkie provider (name or ID): decides the Get Key link
 --   })
